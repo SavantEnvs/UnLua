@@ -1,0 +1,44 @@
+syntax = "proto3";
+package fz;
+
+enum Color { RED = 0; GREEN = 1; BLUE = 2; }
+
+message Inner {
+  int32 a = 1;
+  string s = 2;
+  repeated Inner kids = 3;
+  Msg back = 4;
+}
+
+message Msg {
+  int32 i32 = 1;
+  int64 i64 = 2;
+  uint32 u32 = 3;
+  uint64 u64 = 4;
+  sint32 s32 = 5;
+  sint64 s64 = 6;
+  fixed32 f32 = 7;
+  fixed64 f64 = 8;
+  sfixed32 sf32 = 9;
+  sfixed64 sf64 = 10;
+  float fl = 11;
+  double db = 12;
+  bool b = 13;
+  string str = 14;
+  bytes byt = 15;
+  Color color = 16;
+  Inner inner = 17;
+  repeated int32 packed_i32 = 18;
+  repeated sint64 packed_s64 = 19 [packed = false];
+  repeated string strs = 20;
+  repeated Inner inners = 21;
+  map<string, int32> m1 = 22;
+  map<int64, Inner> m2 = 23;
+  oneof choice {
+    string o_str = 24;
+    Inner o_inner = 25;
+    double o_db = 26;
+  }
+  repeated Color colors = 27;
+  repeated double dbs = 28;
+}

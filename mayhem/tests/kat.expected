@@ -1,0 +1,24 @@
+lua.arith=3,1,1024.0,4611686018427387904
+lua.string=hell0 w0rld, 3.14|ff
+lua.pack=feffffff026162000000000000f83f
+lua.utf8=5,中文
+lua.sort=1,3,5,9
+lua.coroutine=2,42
+lua.load=144
+mime.b64=aGVsbG8gd29ybGQ=
+mime.unb64=hello world
+mime.qp=caf=E9 =3D ok
+mime.unqp=636166e9203d206f6b
+mime.wrp=0d0a787878780d0a787878780d0a7878
+mime.eol=610d0a620d0a630d0a
+mime.dot=2e2e610d0a2e2e62
+json.roundtrip={"a":[1,2.5,"x",true,null]}
+json.decode=vé
+json.pretty=7b0a202020202261223a205b0a2020202020202020322c0a2020202020202020330a202020205d2c0a202020202262223a20310a7d
+json.pointer=20
+json.schema=true,false
+pb.encode=08fbffffffffffffffff01,920103010203,8a01020807,3011
+pb.decode=-5,300,-2,hi,BLUE,7,in,9,2.5,1:2:3
+pb.hex=01 FF,01ff
+pb.slice=8,150
+pb.buffer=960101000000026162

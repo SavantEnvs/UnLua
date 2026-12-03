@@ -1,0 +1,9 @@
+project: savantenvs/UnLua
+target: pb-decode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pb-decode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pb_decode
+    libfuzzer: true
+    timeout: 10
